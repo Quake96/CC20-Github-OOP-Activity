@@ -3,6 +3,19 @@ package programs.CashRegister;
 import core.ProgramInterface;
 import java.util.*;
 
+/**
+ * This class implements a simple cash register program
+ * for CC20 OOP Activity Issue #64.
+ *
+ * Features:
+ * - Item selection
+ * - Calculates total cost
+ * - Handles payment and change
+ * - Prints receipt
+ *
+ * Author: Quake96
+ */
+
 public class CashRegisterProgram implements ProgramInterface {
 
     @Override
